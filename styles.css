@@ -1,2 +1,11 @@
 
-/* Your CSS Code here. */
+
+
+.nav-items{
+  display:flex;
+ gap:100px
+}
+
+#nav-actor,#nav-quote{
+  cursor:pointer;
+}
